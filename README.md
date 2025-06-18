@@ -1,4 +1,4 @@
-let's build a **Nxt Trendz - Cart Features** by applying the concepts of ReactJs.
+**Nxt Trendz - Ecommerce Application**
 
 
 
